@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio DOM - Tienda</title>
+    <style>
+        .card { border: 1px solid #ccc; padding: 20px; width: 250px; text-align: center; font-family: sans-serif; border-radius: 10px; }
+        .product-img { width: 100%; border-radius: 5px; }
+        .controls { margin-top: 15px; display: flex; justify-content: space-around; }
+        .color-btn { width: 30px; height: 30px; border-radius: 50%; cursor: pointer; border: 1px solid #000; }
+        .red { background: red; } .blue { background: blue; }
+        #mensaje { color: green; font-weight: bold; margin-top: 10px; }
+    </style>
+
+</head>
+<body>
+
+    <div class="card">
+        <img id="foto" src="https://img.freepik.com/vector-gratis/dibujado-mano-ilustracion-dibujos-animados-zapatos-correr_23-2150961844.jpg?semt=ais_hybrid&w=740&q=80" alt="Producto" class="product-img">
+        <h2 id="nombre">Super Runner 3000</h2>
+        <p>Precio: <span id="precio">50</span>€</p>
+        
+        <div class="controls">
+            <div class="color-btn red" id="btn-rojo"></div>
+            <div class="color-btn blue" id="btn-azul"></div>
+        </div>
+
+        <p>
+            <input type="checkbox" id="envio-express"> Envío Express (+10€)
+        </p>
+
+        <button id="btn-comprar">Añadir al carrito</button>
+        <p id="mensaje"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
